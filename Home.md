@@ -70,15 +70,15 @@ I work Tuesday-Saturday, and will do my best to respond to emails by my next wor
 
 Make sure that you have access to the following items. More details about how to complete these steps are available below.
 
-- [] Working computer with a reliable internet connection
-- [] University of Colorado email/identikey
-- [] Online Earth Data Science Textbook
-- [] GitHub
+- &#x2705; Working computer with a reliable internet connection
+- &#x2705; University of Colorado email/identikey
+- &#x2705; Online Earth Data Science Textbook
+- &#x2705; GitHub
 
 If you are reading this page, you probably already have an Identikey and GitHub account! You may also wish to check that you have access to the following before the course begins:
 
-- [] Customize your University of Colorado Zoom profile
-- [] Canvas Learning Management System
+- &#x2705; Customize your University of Colorado Zoom profile
+- &#x2705; Canvas Learning Management System
 
 ### A working computer with internet access
 
@@ -88,7 +88,9 @@ If your internet access is limited, you may wish to set up your own coding envir
 
 ### University of Colorado Email/Identikey
 
-**Why do I need this?** Use your University of Colorado email to contact the teaching team and access University of Colorado services like Zoom and PlayPosit
+**Why do I need this?** Use your University of Colorado email to contact the teaching team and access University of Colorado services like Zoom and Canvas.
+
+#### Emailing the instructors
 
 If your email is not personal in nature, but rather a question about the homework, issues with the course website, or issues with Python, please:
 1. See if the question has already been asked on GitHub.
@@ -126,19 +128,20 @@ Do not:
 
 When posting questions about coding issues, please do your best to provide an example of the specific code error that you are encountering. An example of an appropriate way to post code errors is provided below.   
 
-*******
-
 The Code:
 
+```python
+import pandas as pd
 pd.read_cs("filename")
+```
 
 returns this error:
 
-the error message that you receive here
+```
+AttributeError: module 'pandas' has no attribute 'read_cs'
+```
 
-*********
-
-In the example above, the fix would be to make sure your function name is correct (code should be read_csv, rather than read_cs).
+In the example above, the fix would be to make sure your function name is correct (code should be `read_csv`, rather than `read_cs`).
 
 ## Get Help
 
