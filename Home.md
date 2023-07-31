@@ -51,7 +51,7 @@ Email: [elsa.culler@colorado.edu](mailto:elsa.culler@colorado.edu)
 
 <img src="https://avatars.githubusercontent.com/u/3465768" style="float: left;" width=100 />
 
-I work Tuesday-Saturday, and will do my best to respond to emails by my next working day
+I work Tuesday-Saturday so that I can meet with students on weekends. I will do my best to respond to emails by my next working day.
 
 **Office Hours:**
 * Tuesdays 1-3pm in SEEC S346 (Earthlab Education Director office) or virtually on zoom
