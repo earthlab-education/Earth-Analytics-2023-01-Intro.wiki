@@ -250,7 +250,7 @@ Please use the table below to understand how your numeric grade listed on Canvas
 
 | Score | A | A- | B+ | B | B- | C+ | C | C- | D+ | D | D- | F |
 | ----- | - | -- | -- | - | -- | -- | - | -- | -- | - | -- | - |
-| Grade | 93-100 | 90-92 | 87-89 | 83-86 | 80-82 | 77-79 | 73-76 | 67-69 | 60-62 | 0-59 |
+| Grade | 93-100 | 90-92 | 87-89 | 83-86 | 80-82 | 77-79 | 73-76 | 70-72 | 67-69 | 63-66 | 60-62 | 0-59 |
 
 ## University of Colorado Course Policies
 
