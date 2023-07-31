@@ -248,20 +248,9 @@ Grades are calculated using the following percentages:
 
 Please use the table below to understand how your numeric grade listed on Canvas relates to your final letter grade in this course. 
 
-Score | Grade
--------------
-A | 93-100
-A- | 90-92
-B+ | 87-89
-B | 83-86
-B- | 80-82
-C+ | 77-79
-C | 73-76
-C- | 70-72
-D+ | 67-69
-D | 63-66
-D- | 60-62
-F | 0-59
+| Score | A | A- | B+ | B | B- | C+ | C | C- | D+ | D | D- | F |
+| ----- | - | -- | -- | - | -- | -- | - | -- | -- | - | -- | - |
+| Grade | 93-100 | 90-92 | 87-89 | 83-86 | 80-82 | 77-79 | 73-76 | 67-69 | 60-62 | 0-59 |
 
 ## University of Colorado Course Policies
 
