@@ -45,13 +45,11 @@ If you are unable to attend the section you registered for, you may attend anoth
 
 ### Teaching team
 
-#### [Dr. Elsa Culler](https://earthlab.colorado.edu/our-team/elsa-culler) 
+#### [Dr. Elsa Culler](https://github.com/eculler) 
 
 Email: [elsa.culler@colorado.edu](mailto:elsa.culler@colorado.edu)
 
-<img src="https://avatars.githubusercontent.com/u/3465768" style="display: left;" width=100 />
-
-GitHub username: eculler
+<img src="https://avatars.githubusercontent.com/u/3465768" style="float: left;" width=100 />
 
 I work Tuesday-Saturday, and will do my best to respond to emails by my next working day
 
