@@ -1,5 +1,3 @@
-# Introduction to Earth Data Analytics Syllabus
-
 Welcome to Introduction to Earth Data Analytics! This is the first course of three in the Earth Data Analytics -- Foundations professional graduate certificate program. Over the course of the semester, you will learn the basics of writing **open, reproducible earth data science workflows** using the Python programming language.
 
 ---
