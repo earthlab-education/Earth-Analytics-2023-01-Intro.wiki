@@ -49,7 +49,7 @@ If you are unable to attend the section you registered for, you may attend anoth
 
 Email: [elsa.culler@colorado.edu](mailto:elsa.culler@colorado.edu)
 
-<img source="https://avatars.githubusercontent.com/u/3465768" style="width: 10rem; display: left;" />
+<img src="https://avatars.githubusercontent.com/u/3465768" style="width: 10rem; display: left;" />
 
 GitHub username: eculler
 
