@@ -92,7 +92,7 @@ We will be using [the class GitHub repository](https://github.com/earthlab-educa
 
 **Why do I need this?** We will hold discussion sections, office hours, and one-on-one meetings on zoom.
 
-Zoom info: see Important Links
+Zoom info: see [Important Links](!-Important-Links)
 
 On zoom, it will be important to participate actively each week either by speaking or typing in the chat. We understand you may not be able to have video on all the time due to internet limitations. Please use a profile picture showing your face and change your screen name to the name and pronouns you would like to use in class so that we can identify you even if the video feed needs to be turned off. Technical details about how to change identifying information are listed below.
 
