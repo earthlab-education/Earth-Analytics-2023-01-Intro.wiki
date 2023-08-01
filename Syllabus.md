@@ -60,13 +60,13 @@ If you are reading this page, you probably already have an Identikey and GitHub 
 - &#x2705; Customize your University of Colorado Zoom profile
 - &#x2705; Canvas Learning Management System
 
-### A working computer with internet access
+#### A working computer with internet access
 
 **Why do I need this?** Access all course materials online, including live discussion sessions, video content, assignments, discussions, and our custom Python programming environment.
 
 If your internet access is limited, you may wish to set up your own coding environment on your computer so you won't need consistent internet. Follow the instructions on [Setting up Git, Bash, and Miniconda on your computer](https://www.earthdatascience.org/workshops/setup-earth-analytics-python/setup-git-bash-anaconda/) to install the necessary tools for your operating system (Windows, Mac, Linux).
 
-### University of Colorado Email/Identikey
+#### University of Colorado Email/Identikey
 
 **Why do I need this?** Use your University of Colorado email to contact the teaching team and access University of Colorado services like Zoom and Canvas.
 
@@ -76,19 +76,19 @@ If your email is not personal in nature, but rather a question about the homewor
 1. See if the question has already been asked on GitHub.
 2. If the question hasn’t already been asked, please [post your question on the GitHub Discussions](https://github.com/earthlab-education/Earth-Analytics-2023-01-Intro/discussions)
 
-### Online Earth Data Science Textbook
+#### Online Earth Data Science Textbook
 
 **Why do I need this?** The textbook contains lessons related to each week's topic.
 
 The textbook for this course  -  [online textbook for Intro to Earth Data Science ](https://www.earthdatascience.org/courses/intro-to-earth-data-science/) is free and available for you to use at any time. 
 
-### GitHub
+#### GitHub
 
 **Why do I need this?** You will need a [GitHub account](https://github.com/) to access course materials. Use GitHub to access, complete, and submit your assignments and discussion posts. 
 
 We will be using [the class GitHub repository](https://github.com/earthlab-education/Earth-Analytics-2023) to host class discussions, challenges, and technical Q&A.
 
-### Zoom
+#### Zoom
 
 Zoom info: see Important Links
 
@@ -111,7 +111,7 @@ To update name, pronouns, and profile picture:
 
 If you need assistance with running Zoom, please [contact IT](https://oit.colorado.edu/services/conferencing-services/web-conferencing-zoom).
 
-### Canvas Learning Management System
+#### Canvas Learning Management System
 
 **Why do I need this?** If you would like to see your current calculated grade, it will be available on Canvas as we assess your work throughout the semester.
 
