@@ -86,42 +86,7 @@ The textbook for this course  -  [online textbook for Intro to Earth Data Scie
 
 **Why do I need this?** You will need a [GitHub account](https://github.com/) to access course materials. Use GitHub to access, complete, and submit your assignments and discussion posts. 
 
-We will be using [the class GitHub repository](https://github.com/earthlab-education/Earth-Analytics-2023) to host class discussions and technical Q&A.
-
-#### Rules For Posting Online
-
-It is important that you follow the course guidelines when posting questions to GitHub.
-
-Do:
-
-* Post questions that you have about homework assignments.
-* Post issues that you find with the website – typos, errors, points of confusion.
-* Answer other questions if you can (you will receive participation points for posting, so use it!)
-* Upvote questions that you have as well or that you think are written well.
-* Be respectful of your peers. All questions related to data and earth analytics are good questions.
-
-Do not:
-
-* Post any content that is in any way offensive or that violates University codes of conduct (see links below).
-* Post explicit solutions to homework assignments (help each other out but don’t post the answer).
-* Post an entire homework document - rather post a small snippet of code that is causing problems and the associated code error.
-
-When posting questions about coding issues, please do your best to provide an example of the specific code error that you are encountering. An example of an appropriate way to post code errors is provided below.   
-
-The Code:
-
-```python
-import pandas as pd
-pd.read_cs("filename")
-```
-
-returns this error:
-
-```
-AttributeError: module 'pandas' has no attribute 'read_cs'
-```
-
-In the example above, the fix would be to make sure your function name is correct (code should be `read_csv`, rather than `read_cs`).
+We will be using [the class GitHub repository](https://github.com/earthlab-education/Earth-Analytics-2023) to host class discussions, challenges, and technical Q&A.
 
 ## Get Help
 
