@@ -94,7 +94,7 @@ There are several ways that you can get help when you get stuck in this class.
 
 * Ask questions during hands-on exercises in class.
 * Attend office hours or make an appointment.
-* Post your question on GitHUB.
+* Post your question on GitHub.
 
 ### Zoom
 
