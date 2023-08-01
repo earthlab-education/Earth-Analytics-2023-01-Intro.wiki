@@ -74,7 +74,7 @@ If your internet access is limited, you may wish to set up your own coding envir
 
 If your email is not personal in nature, but rather a question about the homework, issues with the course website, or issues with Python, please:
 1. See if the question has already been asked on GitHub.
-2. If the question hasn’t already been asked, please [post your question](###
+2. If the question hasn’t already been asked, please [post your question on the GitHub Discussions](https://github.com/earthlab-education/Earth-Analytics-2023-01-Intro/discussions)
 
 ### Online Earth Data Science Textbook
 
