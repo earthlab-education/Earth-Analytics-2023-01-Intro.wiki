@@ -92,9 +92,14 @@ We will be using [the class GitHub repository](https://github.com/earthlab-educa
 
 There are several ways that you can get help when you get stuck in this class.
 
-* Ask questions during hands-on exercises in class.
-* Attend office hours or make an appointment.
-* Post your question on GitHub.
+- Consult the [textbook](https://www.earthdatascience.org)
+- Post a question to the Discussions on GitHub
+- Attend your discussion section for 30-45 minutes of live group debugging
+- Attend office hours
+- Send an email
+- Schedule a one-on-one
+
+Check out the Important Links in the wiki for more information on accessing all the resources for this course.
 
 ### Zoom
 
