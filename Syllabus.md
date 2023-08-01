@@ -88,22 +88,9 @@ The textbook for this course  -  [online textbook for Intro to Earth Data Scie
 
 We will be using [the class GitHub repository](https://github.com/earthlab-education/Earth-Analytics-2023) to host class discussions, challenges, and technical Q&A.
 
-## Get Help
-
-There are several ways that you can get help when you get stuck in this class.
-
-- Consult the [textbook](https://www.earthdatascience.org)
-- Post a question to the Discussions on GitHub
-- Attend your discussion section for 30-45 minutes of live group debugging
-- Attend office hours
-- Send an email
-- Schedule a one-on-one
-
-Check out the Important Links in the wiki for more information on accessing all the resources for this course.
-
 ### Zoom
 
-Zoom info: [Zoom information](###join-your-discussion-section-on-zoom)
+Zoom info: see Important Links
 
 On zoom, it will be important to participate actively each week either by speaking or typing in the chat. We understand you may not be able to have video on all the time due to internet limitations. Please use a profile picture showing your face and change your screen name to the name and pronouns you would like to use in class so that we can identify you even if the video feed needs to be turned off. Technical details about how to change identifying information are listed below.
 
@@ -129,6 +116,19 @@ If you need assistance with running Zoom, please [contact IT](https://oit.colora
 **Why do I need this?** If you would like to see your current calculated grade, it will be available on Canvas as we assess your work throughout the semester.
 
 You can [log into the Canvas page for this course](https://canvas.colorado.edu/courses/95385/) with your Identikey.
+
+## Get Help
+
+There are several ways that you can get help when you get stuck in this class.
+
+- Consult the [textbook](https://www.earthdatascience.org)
+- Post a question to the Discussions on GitHub
+- Attend your discussion section for 30-45 minutes of live group debugging
+- Attend office hours
+- Send an email
+- Schedule a one-on-one
+
+Check out the Important Links in the wiki for more information on accessing all the resources for this course.
 
 ## Course Overview
 
