@@ -186,6 +186,26 @@ Assignments that you complete will provide you with the skills and resources nee
 
 Important: Please note that the course schedule and content on Canvas is subject to change. This course content schedule is not designed as a contract. Rather, it is an overview guide to the materials that you will review during the semester. Please make sure to attend class and/or check Canvas regularly for final information on deadlines and course content.
 
+## Course topics
+
+| Week | Discussion topic | EDS topic | Viz topic | Analytics topic | SciComm topic | Example analysis |
+| —- | —- | —- | —- |
+| 1 | Open reproducible science | GitHub, Pages, Markdown | Include external images | N/A | Professional portfolio website |
+| 2 | AI-assisted coding | Get started with data in Python | Line plots, grammar of graphics, and labels with hvplot | (generalized) linear models | Assertions/headlines | Climate change with NCEI Climate at a Glance |
+| 3 | Stationarity is dead | Time-series data analysis | Annotating and customizing plots using grammar of graphics elements | Flooding with USGS NWIS |
+| 4 | Who decides what goes on maps? From Data Feminism | Vector data analysis | Building site maps with Natural Earth Data |
+| 5 | Remote sensing and ground truth | Raster data analysis | Change in irrigated agriculture over the Ogalala aquifer with Landsat NDVI |
+| 6 |  | Graph data analysis |  |
+| 7 |  | Text data analysis |  |
+| 8 |  |  |  | 
+| 9 |  |  |  |
+| 10 |  |  |  |
+| 11 |  |  |  |
+| 12 |  |  |  |
+| 13 |  |  |  |
+| 14 |  |  | Final project |
+| 15 |  |  | Final project |
+
 ## Grading
 
 All grading for this course will follow the CU grading policies.
