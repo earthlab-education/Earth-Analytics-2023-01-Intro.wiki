@@ -188,9 +188,14 @@ Important: Please note that the course schedule and content on Canvas is subject
 
 ## Course topics
 
+
 | Week | Discussion topic | EDS topic | Viz topic | Analytics topic | SciComm topic | Case study |
 | —--- | —--------------- | —-------- | —-------- | —-------------- | —------------ | —--------- |
+| | | | | | | |
+
+
 | 1 | Open reproducible science | GitHub, Pages, Markdown | Include external images | N/A | N/A | Professional portfolio website |
+
 
 
 | 2 | AI-assisted coding | Get started with data in Python | Line plots, grammar of graphics, and labels with hvplot | (generalized) linear models | Assertions/headlines | Climate change with NCEI Climate at a Glance |
