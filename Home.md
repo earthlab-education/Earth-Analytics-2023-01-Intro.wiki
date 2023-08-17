@@ -13,4 +13,5 @@
 * [Submit an question](https://github.com/earthlab-education/Earth-Analytics-2023-01-Intro/issues/new)
 * [Upcoming due dates](https://github.com/earthlab-education/Earth-Analytics-2023-01-Intro/milestones)
 
-### [Online textbook](https://www.earthdatascience.org)
+### [Online textbook](https://earthlab-education.github.io/Earth-Analytics-2023-01-Intro/00-learning-portal-landing-page.html)
+You can also check out [our other Earth Data Science educational content](https://www.earthdatascience.org)
