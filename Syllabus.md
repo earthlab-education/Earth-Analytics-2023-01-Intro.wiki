@@ -149,17 +149,20 @@ This course is technical. You will use the Python programming environment and th
 
 At the end of this course, you will learn to program in Python and be able to:
 
-* Write code to process data using the Python programming language and Jupyter notebooks.
-* Design and write a basic algorithm to solve a scientific challenge or process data.
-* Write modular efficient code in Python using functions and loops.
-* Write pseudocode or flow diagrams to organize and outline workflows.
+* **Code**: Design and implement scientific workflows
+* **EDS**: Work with key open Earth Data Science data types
+* **Viz**: Produce interactive and/or publication quality graphics demonstrating findings
+* **Analytics**: Compute key statistics to quantify findings
+* **SciComm**: Implement science communication strategies, such as the assertion evidence framework
 
 You will also learn principles and tools for developing open reproducible science workflows, and be able to:
 
-* Organize documents and directories using sound data management approaches.
-* Write well documented, modular code to support open science workflows.
-* Use Git/GitHub.com to track chances in your code and collaborate with interdisciplinary colleagues.
-* Use Shell to interact with Git and to create and interact with directories and files.
+* Describe how package managers and containers are useful for developing reproducible coding environments
+* Organize documents and directories using sound data management approaches
+* Write documented, modular code while adhering to a style guide
+* Use GitHub.com to track chances in your code and collaborate with interdisciplinary colleagues
+* Develop a professional online portfolio using GitHub Pages
+* Cite data sources and computing packages using the Zotero open-source reference manager
 
 ## Course Components
 
@@ -188,11 +191,23 @@ Important: Please note that the course schedule and content on Canvas is subject
 
 ## Course topics
 
-
-| Week | Discussion topic | EDS topic | Viz topic | Analytics topic | SciComm topic | Case study |
-| —--- | —--------------- | —-------- | —-------- | —-------------- | —------------ | —--------- |
-| 1 | Open reproducible science | GitHub, Pages, Markdown | Include external images | N/A | N/A | Professional portfolio website |
-
+| Week | Discussion topic | Code topic | Open EDS topic | Viz topic | Analytics topic | SciComm topic | Case study |
+| ---- | ---------------- | ---------- | -------------- | --------- | --------------- | ------------- | ---------- |
+| 1 | Open reproducible science | Markdown | Organization and Version control | Include external images | N/A | EDS Professional bio | Professional portfolio website |
+| 2 | AI-assisted coding | Names and Lists | Time-series | Line plots, grammar of graphics, labels | (generalized) linear models | Assertions/headlines | Climate change with NCEI Climate at a Glance |
+| 3 | Stationarity is dead / the copula that destroyed Wall Street | mapping Functions | Units and conversions | Annotating and customizing plots using GoG elements | Exceedance probability | Describing plots | Flooding with USGS NWIS |
+| 4 | Who decides what goes on maps? *from Data Feminism* | (spatial) joins | Vector data | Interactive maps | Compute lengths and areas | Building site maps with Natural Earth Data |
+| 5 | Equity in ground truth | Group by and aggregate | Raster data |  |  | Change in irrigated agriculture over the Ogalala aquifer with Landsat NDVI |
+| 6 |  | Loops | Work with multi-file datasets |  |  |
+| 7 |  | Functions | Work with multi-file datasets |  |  |  |
+| 8 |  | DataFrames | Data  |
+| 9 |  | Objects | Work with multi-file datasets |  |  |  |
+| 10 |  | Object-oriented programming | APIs |  |  |  |
+| 11 |  |  |  |  |  |  |
+| 12 |  |  |  |  |  |  |
+| 13 |  |  |  |  |  |  |
+| 14 |  |  |  |  |  | Final project |
+| 15 |  |  |  |  |  | Final project |
 
 ## Grading
 
