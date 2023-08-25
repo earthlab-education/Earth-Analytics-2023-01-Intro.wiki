@@ -1,7 +1,7 @@
 
 | Week | Discussion topic | Code topic | Open EDS topic | Viz topic | Analytics topic | SciComm topic | Case study |
 | ---- | ---------------- | ---------- | -------------- | --------- | --------------- | ------------- | ---------- |
-| 1 | Open reproducible science | Markdown | Organization and Version control | Include external images | N/A | EDS Professional bio | Professional portfolio website |
+| 1 | FAIR and CARE data principles | Markdown | Organization and Version control | Include external images | N/A | EDS Professional bio | Professional portfolio website |
 | 2 | Stationarity is dead  | Names and Lists | Time-series | Line plots, grammar of graphics, labels | (generalized) linear models | Assertions/headlines | Climate change with NCEI Climate at a Glance |
 | 3 | Extreme values/the copula that destroyed Wall Street | mapping Functions | Units and conversions | Annotating and customizing plots using GoG elements | Exceedance probability | Describing plots | Flooding with USGS NWIS |
 | 4 | AI-assisted coding | Tidy data and (temporal) joins | Time series data harmonization / resampling | Scatterplots and other multi-series displays | Correlation and lagged correlation | Writing about assumptions and inference | Urban flooding - impermeable surfaces decrease time of concentration (Phoenix or Tuscon? Somewhere with a lot of recent growth) |
