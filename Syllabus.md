@@ -189,7 +189,7 @@ Assignments that you complete will provide you with the skills and resources nee
 
 Important: Please note that the course schedule and content on Canvas is subject to change. This course content schedule is not designed as a contract. Rather, it is an overview guide to the materials that you will review during the semester. Please make sure to attend class and/or check Canvas regularly for final information on deadlines and course content.
 
-## Course topics
+## [Course topics](https://github.com/earthlab-education/Earth-Analytics-2023-01-Intro/wiki/Course-topics)
 
 
 ## Grading
