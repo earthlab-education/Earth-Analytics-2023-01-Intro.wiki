@@ -12,10 +12,10 @@ This class is fully remote, with synchronous (e.g. interactive and held at a par
 
 Section times:
 
-* Wednesdays 1:00-2:30 US Mountain Time
-* Wednesdays 4:00-5:30 US Mountain Time
-* Thursdays 1:00-2:30 US Mountain Time
-* Thursdays 4:00-5:30 US Mountain Time
+* Wednesdays 1:00-2:30 US Mountain Time with Dr. Lilly Jones
+* Wednesdays 4:00-5:30 US Mountain Time with Dr. Nathan Quarderer
+* Thursdays 1:00-2:30 US Mountain Time with Dr. Elsa Culler
+* Thursdays 4:00-5:30 US Mountain Time with Nathan Korinek
 * Asynchronous
 
 Each week you will be required to either:
