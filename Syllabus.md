@@ -37,7 +37,7 @@ I work Tuesday-Saturday so that I can meet with students on weekends. I will do 
 
 **Office Hours:**
 * Tuesdays 1-3pm in SEEC S346 (Earthlab Education Director office) or virtually on zoom
-* Sunday 3-5pm US Mountain Time virtually on zoom only
+* Saturday 3-5pm US Mountain Time virtually on zoom only
 * [Schedule an appointment on zoom](https://calendly.com/elsa-culler/60min)
 
 ## Dr. Nathan Quarderer
