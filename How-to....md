@@ -4,11 +4,11 @@
 
 1. Navigate to the GitHub Issue for the coding challenge
 2. Click on the GitHub Classroom link in the Issue
-3. Reload the page to get to the new challenge repository created for you
+3. Reload the page to get to the new challenge repository created for you. The url should look something like `www.github.com/earthlab-education/<assignment-name>-<your-username>`
 
 ## Work on a coding challenge in GitHub Codespaces
 
-(Note that sometimes buttons are a different color)
+(Note that sometimes buttons are blue instead of green)
 
 1. Navigate to your assignment repository (e.g. www.github.com/earthlab-education/assignment-name-username). TIP: you can always get back to your assignment repository by clicking on the GitHub Classroom link
 2. Click on the green Code button
