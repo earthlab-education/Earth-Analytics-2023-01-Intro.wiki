@@ -40,7 +40,10 @@ I work Tuesday-Saturday so that I can meet with students on weekends. I will do 
 * Saturday 3-5pm US Mountain Time virtually on zoom only
 * [Schedule an appointment on zoom](https://calendly.com/elsa-culler/60min)
 
-## Dr. Nathan Quarderer
+## [Dr. Nathan Quarderer](https://github.com/nquarder)
+Email: [nathan.quarderer@colorado.edu](mailto:nathan.quarderer@colorado.edu)
+
+<img src="https://earthlab.colorado.edu/sites/default/files/styles/square_med/public/media/image/profile.png?itok=81I5qGge" style="float: left;" width=100 />
 
 ## Nathan Korinek
 
