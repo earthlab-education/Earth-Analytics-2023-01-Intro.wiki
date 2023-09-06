@@ -4,7 +4,7 @@ Welcome to the Earth Analytics Foundations wiki, Fall 2023
 
 ## Join your discussion section on zoom
 
-* One-click join: https://cuboulder.zoom.us/j/91586919508?pwd=V0wvSjNtKzZ6TW0zL2FQYTRUYkhOZz09)
+* One-click join: https://cuboulder.zoom.us/j/91586919508?pwd=V0wvSjNtKzZ6TW0zL2FQYTRUYkhOZz09
 * Meeting ID: 915 8691 9508
 * Passcode: 103322
 
