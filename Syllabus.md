@@ -10,44 +10,12 @@ This class is fully remote, with synchronous (e.g. interactive and held at a par
 
 ## Discussion sections
 
-Section times:
-
-* Wednesdays 1:00-2:30 US Mountain Time with Dr. Lilly Jones
-* Wednesdays 4:00-5:30 US Mountain Time with Dr. Nathan Quarderer
-* Thursdays 1:00-2:30 US Mountain Time with Dr. Elsa Culler
-* Thursdays 4:00-5:30 US Mountain Time with Nathan Korinek
-* Asynchronous
-
 Each week you will be required to either:
 
 * attend **one** 90 minute synchronous remote section
 * or complete an additional asynchronous post on GitHub by replying to the relevant `discussion` Issue.
 
 If you are unable to attend the section you registered for, you may attend another one, provided you contact the teaching team. The sections will be small (4-8 students) and we need to ensure that there is enough attendance at each one to have a good discussion.
-
-# Teaching team
-
-## [Dr. Elsa Culler](https://github.com/eculler) 
-
-Email: [elsa.culler@colorado.edu](mailto:elsa.culler@colorado.edu)
-
-<img src="https://avatars.githubusercontent.com/u/3465768" style="float: left;" width=100 />
-
-I work Tuesday-Saturday so that I can meet with students on weekends. I will do my best to respond to emails by my next working day.
-
-**Office Hours:**
-* Tuesdays 1-3pm in SEEC S346 (Earthlab Education Director office) or virtually on zoom
-* Saturday 3-5pm US Mountain Time virtually on zoom only
-* [Schedule an appointment on zoom](https://calendly.com/elsa-culler/60min)
-
-## [Dr. Nathan Quarderer](https://github.com/nquarder)
-Email: [nathan.quarderer@colorado.edu](mailto:nathan.quarderer@colorado.edu)
-
-<img src="https://earthlab.colorado.edu/sites/default/files/styles/square_med/public/media/image/profile.png?itok=81I5qGge" style="float: left;" width=100 />
-
-## Nathan Korinek
-
-## Dr. Lilly Sanovia
 
 # Accessing course content
 
