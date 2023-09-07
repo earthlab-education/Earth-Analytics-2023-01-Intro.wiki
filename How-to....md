@@ -1,5 +1,17 @@
 # Coding challenges
 
+## Create a Pull Request on GitHub in the class repository
+
+[Check out this video](https://cuboulder.zoom.us/rec/share/vBXAUiUQfOGGSpoUXfNCtIsDfnX0hdLZSzZcLDwaqb8Qq-cbl0eltU4ip9oPF11L.lEIcln5pCJWSRO_h)
+
+1. Change to the branch that matches your username
+2. Make your changes
+3. Go to the `Pull Requests` tab
+4. Click on the `New Pull Request` button
+5. Change the dropdown on the **right** to your branch name, making sure the arrow points to the main branch
+  <img width="880" alt="image" src="https://github.com/earthlab-education/Earth-Analytics-2023-01-Intro/assets/3465768/de68065f-df2d-468d-a3fd-75649f8e738a">
+6. Click the `Create Pull Request` button
+
 ## Accept a GitHub Classroom assignment
 
 1. Navigate to the GitHub Issue for the coding challenge
