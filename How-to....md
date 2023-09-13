@@ -12,6 +12,23 @@
   <img width="880" alt="image" src="https://github.com/earthlab-education/Earth-Analytics-2023-01-Intro/assets/3465768/de68065f-df2d-468d-a3fd-75649f8e738a">
 6. Click the `Create Pull Request` button
 
+## Post your analysis to your portfolio
+
+[Check out this video](https://cuboulder.zoom.us/rec/share/HuEaneQBgEd2CGFYoHml8UApWALPFNMfyFpuzGMK9lsMgJiOad3C3luJMxcjp5vW.29uoQ80zuNljIReM)
+
+0. Copy the .devcontainer.json file to your portfolio repository if needed
+1. Open a Codespace
+2. Create a new notebook (must end in the .ipynb extension)
+3. Write your analysis code in the new notebook (go ahead and copy the code, but don't try to copy the whole notebook)
+4. Add the following in a code cell at the end of the notebook:
+  ```
+  %%capture
+  %%bash
+  jupyter nbconvert <your-notebook-name>.ipynb --to html --no-input
+  ```
+5. Now each time you `Restart` and `Run All` your notebook will be exported. 
+6. You can find a link to your new page at `https://<your-username>.github.io/<path/to/your/notebook>.html. Post it in your branch in the class repository, and then create a pull request.
+
 ## Accept a GitHub Classroom assignment
 
 1. Navigate to the GitHub Issue for the coding challenge
