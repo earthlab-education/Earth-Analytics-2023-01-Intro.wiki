@@ -29,6 +29,16 @@
 5. Now each time you `Restart` and `Run All` your notebook will be exported. 
 6. You can find a link to your new page at `https://<your-username>.github.io/<path/to/your/notebook>.html. Post it in your branch in the class repository, and then create a pull request.
 
+## Review a portfolio submission
+
+You should get an assignment for each review. When you receive it in your notifications or email:
+
+1. Go to the `Changed Files` tab of the pull request (PR)
+2. Follow the link to the portfolio submission
+3. Start a review in the PR - a couple statements of constructive feedback or observations is fine
+4. As long as the link works and you are able to view the submission, select `Approve` (no need to get in an exchange about these, even if you would like to see changes)
+5. Submit your review
+
 ## Accept a GitHub Classroom assignment
 
 1. Navigate to the GitHub Issue for the coding challenge
