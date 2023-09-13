@@ -27,7 +27,7 @@
   jupyter nbconvert <your-notebook-name>.ipynb --to html --no-input
   ```
 5. Now each time you `Restart` and `Run All` your notebook will be exported. 
-6. You can find a link to your new page at `https://<your-username>.github.io/<path/to/your/notebook>.html. Post it in your branch in the class repository, and then create a pull request.
+6. You can find a link to your new page at `https://<your-username>.github.io/<path/to/your/notebook>.html`. Post it in your branch in the class repository, and then create a pull request.
 
 ## Review a portfolio submission
 
