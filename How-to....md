@@ -1,5 +1,17 @@
 # Coding challenges
 
+
+## Apply for GitHub Student Benefits from out of state
+
+We hear this works - let us know if it does not (or if you don't have multiple devices you can use)!
+
+1. Go to the [GitHub Student Pack signup page](https://education.github.com/pack) on your phone connected to a cell network 
+2. Click Sign Up and log in
+3. When you get to the part about uploading your proof of enrollment, select the option to take a photo of your schedule
+4. On your computer, go to the [Buff Portal](https://buffportal.colorado.edu). Open up your class schedule, or any other document that says your name, the University of Colorado Boulder, and dates that you are currently enrolled.
+5. Take a photo with your phone
+6. Submit your Student Pack request
+
 ## Create a Pull Request on GitHub in the class repository
 
 [Check out this video](https://cuboulder.zoom.us/rec/share/vBXAUiUQfOGGSpoUXfNCtIsDfnX0hdLZSzZcLDwaqb8Qq-cbl0eltU4ip9oPF11L.lEIcln5pCJWSRO_h)
