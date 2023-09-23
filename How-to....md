@@ -1,5 +1,34 @@
 # Coding challenges
 
+## Get feedback on your work
+
+If you feel there has been an error in your grading, get in touch with the teaching team.
+
+We have a flexible late policy - if you would like to submit or resubmit late work for any reason, you may do that and contact the teaching team for a re-grade. Just know that it may take some extra time to complete on our end.
+
+### On your autograded GitHub Classroom assignment
+
+For each graded notebook cell, you will be able to see:
+- points awarded for each part of the assignment
+- (for code cells) test results as run on the grader's computer
+- (for tasks and written answers) the mark scheme indicating how written responses are evaluated
+- any comments from the grader.
+
+To access your feedback:
+
+1. Return to your GitHub Classroom repository (you can always follow the assignment link if need be). Each notebook should have an html file with feedback.
+2. Click on the html file for the notebook you want to view
+3. Identify the Download button in the upper right of the file view and click it
+4. Open the downloaded HTML file. This should happen automatically in a web browser.
+
+### On your portfolio page
+
+This feedback will be available on your Pull Request as a review. Make sure to remove the `is:open` filter from your search to view past pull requests.
+
+### On your participation
+
+- Discussion participation scores will be available in Canvas and are based on EITHER your presence in the section zoom meeting OR posts made in the GitHub Discussions. 
+- Q&A participation will be calculated at the mid-term and at the end of the semester. If you need more information about how to get participation points, please get in touch.
 
 ## Apply for GitHub Student Benefits from out of state
 
