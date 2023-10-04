@@ -59,3 +59,4 @@ Email: [nathan.quarderer@colorado.edu](mailto:nathan.quarderer@colorado.edu)
 ## Nathan Korinek
 
 ## Dr. Lilly Sanovia
+Email: [lijo8146@colorado.edu](mailto:lijo8146@colorado.edu)
